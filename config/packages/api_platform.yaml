@@ -1,0 +1,16 @@
+api_platform:
+    title: API Bar
+    version: 1.0.0
+    formats:
+        jsonld: ['application/ld+json']
+        json: ['application/json']
+    defaults:
+        stateless: true
+        cache_headers:
+            vary: ['Content-Type', 'Authorization', 'Origin']
+    # Bouton "Authorize" dans Swagger (/api/docs) : saisir "Bearer <token>"
+    swagger:
+        api_keys:
+            JWT:
+                name: Authorization
+                type: header
