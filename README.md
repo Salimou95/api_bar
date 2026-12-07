@@ -1,6 +1,7 @@
 # API Bar
 
-API de gestion d'un bar (boissons, commandes, personnel) avec **Symfony 8.1**, **API Platform 5** et une authentification **JWT** (LexikJWTAuthenticationBundle).
+Membre du groupe 
+Salimou Diaby
 
 ## Prérequis
 
