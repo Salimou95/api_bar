@@ -22,3 +22,7 @@
 /public/media/*
 !/public/media/.gitkeep
 ###< uploads ###
+
+###> IDE (PhpStorm) ###
+/.idea/
+###< IDE ###
