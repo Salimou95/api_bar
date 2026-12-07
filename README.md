@@ -1,6 +1,7 @@
 # API Bar
 
-Membre du groupe 
+Membre du groupe:
+
 Salimou Diaby
 
 ## Collection Postman
