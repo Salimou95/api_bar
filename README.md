@@ -3,6 +3,10 @@
 Membre du groupe 
 Salimou Diaby
 
+## Collection Postman
+
+La collection Postman avec toutes les routes se trouve dans `postman/API Bar.postman_collection`.
+
 ## Prérequis
 
 - PHP 8.4 ou plus
